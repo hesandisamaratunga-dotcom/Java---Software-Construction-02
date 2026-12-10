@@ -6,7 +6,7 @@ distribution of the rolled numbers to the console.
 
 Example output:*/
 
-package ProgramFlow;
+package programflow;
 
 import java.util.Random;
 

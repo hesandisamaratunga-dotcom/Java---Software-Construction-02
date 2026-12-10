@@ -5,7 +5,7 @@ a leap year if the year is divisible by 4, unless it has a divisor
 100 but not 400. Write a program that checks whether a given
 year is a leap year.*/
 
-package ProgramFlow;
+package programflow;
 
 import java.util.Scanner;                    // 1. import (top of the file)
 

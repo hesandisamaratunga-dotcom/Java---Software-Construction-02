@@ -1,4 +1,4 @@
-package FirstAppPackage;
+package firstapppackage;
 
 public class PrintLines {
     public static void main(String[]args){

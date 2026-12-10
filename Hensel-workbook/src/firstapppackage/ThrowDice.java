@@ -5,7 +5,7 @@ a) Generated random numbers are first scaled by a factor of 6 (i.e., 6.0 * Math.
 b) Generated random numbers are first scaled by 6000 (i.e., 6000.0 * Math.random()).
 */
 
-package FirstAppPackage;
+package firstapppackage;
 
 import java.util.Random;
 

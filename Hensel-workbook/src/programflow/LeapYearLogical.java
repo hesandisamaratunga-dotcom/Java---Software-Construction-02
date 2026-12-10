@@ -1,7 +1,7 @@
 /*Problem 13. (Class: LeapYearLogical) Find a solution to Problem 12 in which
 no if statements are used to determine whether it is a leap year.*/
 
-package ProgramFlow;
+package programflow;
 
 import java.util.Scanner;
 

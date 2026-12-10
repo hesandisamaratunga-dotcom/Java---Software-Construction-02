@@ -9,7 +9,7 @@ A period of 3867 seconds corresponds to 1:04:27 hours .
  */
 
 
-package FirstAppPackage;
+package firstapppackage;
 
 public class PeriodSeconds {
     public static void main(String[] args) {

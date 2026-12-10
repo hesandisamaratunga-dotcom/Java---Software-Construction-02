@@ -4,7 +4,7 @@ a) a for loop,
 b) a while loop, and
 c) a do/while loop.   */
 
-package ProgramFlow;
+package programflow;
 
 public class LoopTypes {
 

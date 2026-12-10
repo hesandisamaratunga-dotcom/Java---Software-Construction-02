@@ -6,7 +6,7 @@
  Check the output using selected radii.
  */
 
-package ProgramFlow;
+package programflow;
 
 import java.util.Scanner;
 

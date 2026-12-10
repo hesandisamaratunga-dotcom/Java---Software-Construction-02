@@ -12,7 +12,7 @@ sample output:
 12 players per team with 3 player(s) remaining.
 
  */
-package FirstAppPackage;
+package firstapppackage;
 
 public class TeamPlayers {
     public static void main(String[] args) {

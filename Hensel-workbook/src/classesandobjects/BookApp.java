@@ -6,7 +6,13 @@ initializes it, and prints the attributes to the console.
 
 Sample output:
 There is an object for the following book:
-Horst Evers: “If I were you, I would love myself”*/
+Horst Evers: “If I were you, I would love myself”
+
+Exercise 29. (Class: BookApp) Extend the Book class from Exercise 27 to include getters
+and setters for the attributes (Fig. 3.1).
+Modify the executable program so that the Book attributes are accessed exclusively through getters and setters.
+
+*/
 
 package classesandobjects;
 

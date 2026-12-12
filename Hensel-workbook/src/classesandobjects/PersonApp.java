@@ -34,7 +34,7 @@ public class PersonApp {
         //person2.lastName = "Armstrong";
 
 
-        System.out.println("There are objects for following people");
+        //System.out.println("There are objects for following people");
         //System.out.println(person1.firstName + " " + person1.lastName);
         //System.out.println(person2.firstName + " " + person2.lastName);
 

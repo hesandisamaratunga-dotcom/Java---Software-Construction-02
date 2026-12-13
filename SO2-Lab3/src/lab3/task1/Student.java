@@ -10,7 +10,7 @@ public class Student extends Person {
     private static int nextMatriculationNumber = 1001;  // static: shared by all students
 
     public Student(String firstName, String lastName, int day, int month, int year) {
-        super(firstName, lastName, day, month, year);   // 1) let Person fill in its own fields
+        super(firstName, lastName, day, month, year);   // 1) super(...) calls the parent's constructor
         matriculationNumber = nextMatriculationNumber;  // 2) give this student the next free number
         nextMatriculationNumber++;                      // 3) the next student gets number + 1
     }
@@ -28,6 +28,7 @@ public class Student extends Person {
     }
 
     // Overrides toString() of Person and reuses it with super.toString()
+    //super.toString() calls a parent's method.
     @Override
     public String toString() {
         return "Matr.-No. " + matriculationNumber + " | " + super.toString();

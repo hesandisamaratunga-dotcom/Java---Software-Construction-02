@@ -6,6 +6,7 @@ package lab3.task1;
 
 public class Person {
 
+    //fields
     protected String firstName;
     protected String lastName;
     protected int day, month, year;          // date of the last name change (same as Lab 2)
@@ -13,6 +14,7 @@ public class Person {
     // Class variable: one counter shared by all Person objects (Student objects count too)
     private static int personCount = 0;
 
+    //constructor
     public Person(String firstName, String lastName, int day, int month, int year) {
         this.firstName = firstName;
         this.lastName = lastName;
@@ -22,12 +24,14 @@ public class Person {
         personCount++;
     }
 
+    //getters
     public String getFirstName() { return firstName; }
     public String getLastName()  { return lastName; }
     public int getDay()   { return day; }
     public int getMonth() { return month; }
     public int getYear()  { return year; }
 
+    //setters
     public void setFirstName(String firstName) { this.firstName = firstName; }
     public void setLastName(String lastName)   { this.lastName = lastName; }
     public void setDay(int day)   { this.day = day; }
@@ -44,6 +48,7 @@ public class Person {
 
     public static int getPersonCount() { return personCount; }
 
+    //override: Returns a readable string built from fields
     @Override
     public String toString() {
         return firstName + " " + lastName + " | name change date: " + day + "." + month + "." + year;

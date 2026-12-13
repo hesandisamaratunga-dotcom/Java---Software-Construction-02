@@ -1,4 +1,4 @@
-package lab3.task5;
+package lab3;
 
 public interface GradingStrategy {
     String convert(double percent);     // 0..100 -> grade text

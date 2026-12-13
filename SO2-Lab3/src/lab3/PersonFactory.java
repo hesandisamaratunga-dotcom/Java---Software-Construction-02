@@ -1,7 +1,4 @@
-package lab3.task5;
-
-import lab3.task4.Person;
-import lab3.task4.Student;
+package lab3;
 
 public abstract class PersonFactory {
     public static Person createPerson(String type, String first, String last, int d, int m, int y) {

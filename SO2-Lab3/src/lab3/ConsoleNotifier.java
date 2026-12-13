@@ -1,6 +1,4 @@
-package lab3.task5;
-
-import lab3.task4.Student;
+package lab3;
 
 public class ConsoleNotifier implements StudentObserver {
     public void onStudentAdded(Student s)    { System.out.println("  [Observer] added:    " + s); }

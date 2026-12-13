@@ -1,8 +1,4 @@
-package lab3.task5;
-
-import lab3.task4.Student;
-import lab3.task6.StudentManagementException;
-import lab3.task4.StudentRegistry;
+package lab3;
 
 public class Task5Demo {
 

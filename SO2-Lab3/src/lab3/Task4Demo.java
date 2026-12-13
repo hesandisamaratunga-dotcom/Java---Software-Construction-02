@@ -1,6 +1,4 @@
-package lab3.task4;
-
-import lab3.task6.StudentManagementException;
+package lab3;
 
 import java.util.*;
 

@@ -1,4 +1,4 @@
-package lab3.task5;
+package lab3;
 
 public abstract class Course {
     protected String title; protected int ects;

@@ -9,7 +9,9 @@ public class Car extends Vehicle {
         this.numberOfDoors = numberOfDoors;     // Car only sets what is new
     }
 
-    public int getNumberOfDoors() { return numberOfDoors; }
+    public int getNumberOfDoors() {
+        return numberOfDoors;
+    }
 
     @Override
     public void displayInfo() {

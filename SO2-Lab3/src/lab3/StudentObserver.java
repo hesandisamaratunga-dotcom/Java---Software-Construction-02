@@ -1,6 +1,4 @@
-package lab3.task5;
-
-import lab3.task4.Student;
+package lab3;
 
 public interface StudentObserver {
     void onStudentAdded(Student student);

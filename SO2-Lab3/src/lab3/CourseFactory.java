@@ -1,4 +1,4 @@
-package lab3.task5;
+package lab3;
 
 public abstract class CourseFactory {
     public static Course createCourse(String type, String title, int ects) {

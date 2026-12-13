@@ -1,9 +1,4 @@
-package lab3.task4;
-
-import lab3.task6.InvalidMatriculationNumberException;
-import lab3.task6.StudentNotFoundException;
-import lab3.task5.StudentObserver;
-import lab3.task6.StudentRegistryFullException;
+package lab3;
 
 import java.util.*;
 import java.util.function.*;
@@ -56,7 +51,9 @@ public class StudentRegistry {
     public boolean isNumberUsed(int n) { return usedNumbers.contains(n); }   // Set lookup
     public void clear() { students.clear(); usedNumbers.clear(); byNumber.clear(); }
 
-    // ----- generic sort (insertion sort, works with any Comparator) -----
+
+    //04. Implement multiple sorting options with your favorite sorting algorithm (refer to the last lab):
+    // ----- generic sort (insertion sort, works with a Comparator) -----
     public static <T> void insertionSort(List<T> list, Comparator<? super T> cmp) {
         for (int i = 1; i < list.size(); i++) {
             T key = list.get(i);
@@ -86,6 +83,7 @@ public class StudentRegistry {
         return copy;
     }
 
+    //05. Add advanced search functionality with your favorite search algortihm:
     // ----- generic linear search with Predicate -----
     public static <T> List<T> search(List<T> list, Predicate<? super T> p) {
         List<T> result = new ArrayList<>();

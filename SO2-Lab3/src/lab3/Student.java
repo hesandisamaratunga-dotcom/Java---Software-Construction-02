@@ -1,14 +1,12 @@
-package lab3.task4;
-
-import lab3.task6.InputValidator;
-import lab3.task6.InvalidMatriculationNumberException;
+package lab3;
 
 public class Student extends Person {
     private int matriculationNumber;
     private static int nextMatriculationNumber = 1001;
 
+    //constructor
     public Student(String firstName, String lastName, int d, int m, int y) {
-        super(firstName, lastName, d, m, y);
+        super(firstName, lastName, d, m, y);    //Parent's constructor
         this.matriculationNumber = nextMatriculationNumber++;
     }
 

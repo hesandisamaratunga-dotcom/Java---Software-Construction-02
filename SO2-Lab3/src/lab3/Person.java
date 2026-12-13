@@ -1,6 +1,4 @@
-package lab3.task4;
-
-import lab3.task6.InputValidator;
+package lab3;
 
 import java.time.*;
 
@@ -10,7 +8,9 @@ public class Person {
     protected int day, month, year;
     private static int personCount = 0;
 
+    //Constructor
     public Person(String firstName, String lastName, int day, int month, int year) {
+        //Checks at the door
         InputValidator.validateName(firstName);
         InputValidator.validateName(lastName);
         InputValidator.validateDate(day, month, year);

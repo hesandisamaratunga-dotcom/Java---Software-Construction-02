@@ -20,7 +20,7 @@ public class Song {
 
     //exercise 32
     public Song(String firstName, String lastName, String title) {
-        this(title,new Person(firstName, lastName));
+        this(title, new Person(firstName, lastName));
     }
 
     //getters
